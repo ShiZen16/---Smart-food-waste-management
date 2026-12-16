@@ -1,4 +1,4 @@
-Sprint Planning and Execution Documentation
+Sprint    Planning and Execution Documentation
 Project Name: Smart Food Waste Management and Redistribution System Document ID: PM-01 Version: 1.0 Prepared By: Smart Food Waste Management Team Team Members: Nature Thapa, Binayak Khatiwoda, Raju Kumar Yadav Instructor: Gaman Aryal Course: CSE 220 – Principles of Software Engineering Status: Version 1.0
 
 1. Introduction
