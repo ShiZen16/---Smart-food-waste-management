@@ -11,6 +11,7 @@ The project focuses on improving communication, simplifying donation management,
 ## Project Objectives
 
 - Reduce avoidable food waste by encouraging surplus food donation.
+  
 - Connect food donors with authorized organizations.
 - Simplify the process of listing, requesting, and managing food donations.
 - Improve transparency through donation status tracking and history.
